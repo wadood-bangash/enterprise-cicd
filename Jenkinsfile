@@ -5,8 +5,8 @@ pipeline {
         TAG = "${BUILD_NUMBER}"
     }
     options {
-        timestamp()
-        buildDiscarder(logRotator(numToKeepstr: '10'))
+        timestamps()
+        buildDiscarder(logRotator(numToKeepStr: '10'))
     }
     stages {
         stage('checkout'){
